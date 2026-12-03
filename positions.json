@@ -3,154 +3,154 @@
     "name": "和益",
     "entry_date": "2026-09-16",
     "entry_price": 39.05,
-    "current_price": 41.6,
-    "return_pct": 6.53,
+    "current_price": 42.6,
+    "return_pct": 9.09,
     "cost_per_sheet": 39050,
-    "profit_loss": 2550
+    "profit_loss": 3550
   },
   "1710": {
     "name": "東聯",
     "entry_date": "2026-09-16",
     "entry_price": 16.1,
-    "current_price": 15.15,
-    "return_pct": -5.9,
+    "current_price": 15.55,
+    "return_pct": -3.42,
     "cost_per_sheet": 16100,
-    "profit_loss": -950
+    "profit_loss": -550
   },
   "1808": {
     "name": "潤隆",
     "entry_date": "2026-09-16",
     "entry_price": 33.4,
-    "current_price": 42.1,
-    "return_pct": 26.05,
+    "current_price": 46.25,
+    "return_pct": 38.47,
     "cost_per_sheet": 33400,
-    "profit_loss": 8700
+    "profit_loss": 12850
   },
   "2033": {
     "name": "佳大",
     "entry_date": "2026-09-16",
     "entry_price": 28.05,
-    "current_price": 65.7,
-    "return_pct": 134.22,
+    "current_price": 68.2,
+    "return_pct": 143.14,
     "cost_per_sheet": 28050,
-    "profit_loss": 37650
+    "profit_loss": 40150
   },
   "2103": {
     "name": "台橡",
     "entry_date": "2026-09-16",
     "entry_price": 26.6,
-    "current_price": 20.3,
-    "return_pct": -23.68,
+    "current_price": 20.7,
+    "return_pct": -22.18,
     "cost_per_sheet": 26600,
-    "profit_loss": -6300
+    "profit_loss": -5900
   },
   "2305": {
     "name": "全友",
     "entry_date": "2026-09-16",
     "entry_price": 49.4,
-    "current_price": 34.55,
-    "return_pct": -30.06,
+    "current_price": 35.35,
+    "return_pct": -28.44,
     "cost_per_sheet": 49400,
-    "profit_loss": -14850
+    "profit_loss": -14050
   },
   "2413": {
     "name": "環科",
     "entry_date": "2026-09-16",
     "entry_price": 53.0,
-    "current_price": 59.2,
-    "return_pct": 11.7,
+    "current_price": 60.4,
+    "return_pct": 13.96,
     "cost_per_sheet": 53000,
-    "profit_loss": 6200
+    "profit_loss": 7400
   },
   "2426": {
     "name": "鼎元",
     "entry_date": "2026-09-16",
     "entry_price": 99.4,
-    "current_price": 66.1,
-    "return_pct": -33.5,
+    "current_price": 69.0,
+    "return_pct": -30.58,
     "cost_per_sheet": 99400,
-    "profit_loss": -33300
+    "profit_loss": -30400
   },
   "2466": {
     "name": "冠西電",
     "entry_date": "2026-09-16",
     "entry_price": 105.5,
-    "current_price": 407.5,
-    "return_pct": 286.26,
+    "current_price": 418.0,
+    "return_pct": 296.21,
     "cost_per_sheet": 105500,
-    "profit_loss": 302000
+    "profit_loss": 312500
   },
   "2491": {
     "name": "吉祥全",
     "entry_date": "2026-09-16",
     "entry_price": 40.6,
-    "current_price": 30.4,
-    "return_pct": -25.12,
+    "current_price": 30.15,
+    "return_pct": -25.74,
     "cost_per_sheet": 40600,
-    "profit_loss": -10200
+    "profit_loss": -10450
   },
   "2603": {
     "name": "長榮",
     "entry_date": "2026-09-16",
     "entry_price": 238.5,
-    "current_price": 250.5,
-    "return_pct": 5.03,
+    "current_price": 269.5,
+    "return_pct": 13.0,
     "cost_per_sheet": 238500,
-    "profit_loss": 12000
+    "profit_loss": 31000
   },
   "2605": {
     "name": "新興",
     "entry_date": "2026-09-16",
     "entry_price": 36.3,
-    "current_price": 31.5,
-    "return_pct": -13.22,
+    "current_price": 31.75,
+    "return_pct": -12.53,
     "cost_per_sheet": 36300,
-    "profit_loss": -4800
+    "profit_loss": -4550
   },
   "2609": {
     "name": "陽明",
     "entry_date": "2026-09-16",
     "entry_price": 60.6,
-    "current_price": 56.8,
-    "return_pct": -6.27,
+    "current_price": 58.3,
+    "return_pct": -3.8,
     "cost_per_sheet": 60600,
-    "profit_loss": -3800
+    "profit_loss": -2300
   },
   "2615": {
     "name": "萬海",
     "entry_date": "2026-09-16",
     "entry_price": 115.5,
-    "current_price": 101.0,
-    "return_pct": -12.55,
+    "current_price": 106.5,
+    "return_pct": -7.79,
     "cost_per_sheet": 115500,
-    "profit_loss": -14500
+    "profit_loss": -9000
   },
   "2637": {
     "name": "慧洋-KY",
     "entry_date": "2026-09-16",
     "entry_price": 104.5,
-    "current_price": 89.2,
-    "return_pct": -14.64,
+    "current_price": 92.8,
+    "return_pct": -11.2,
     "cost_per_sheet": 104500,
-    "profit_loss": -15300
+    "profit_loss": -11700
   },
   "2915": {
     "name": "潤泰全",
     "entry_date": "2026-09-16",
     "entry_price": 57.2,
-    "current_price": 50.6,
-    "return_pct": -11.54,
+    "current_price": 50.8,
+    "return_pct": -11.19,
     "cost_per_sheet": 57200,
-    "profit_loss": -6600
+    "profit_loss": -6400
   },
   "3008": {
     "name": "大立光",
     "entry_date": "2026-09-16",
     "entry_price": 6350.0,
-    "current_price": 4520.0,
-    "return_pct": -28.82,
+    "current_price": 4650.0,
+    "return_pct": -26.77,
     "cost_per_sheet": 6350000,
-    "profit_loss": -1830000
+    "profit_loss": -1700000
   },
   "3024": {
     "name": "憶聲",
@@ -165,19 +165,19 @@
     "name": "聯詠",
     "entry_date": "2026-09-16",
     "entry_price": 546.0,
-    "current_price": 449.0,
-    "return_pct": -17.77,
+    "current_price": 456.0,
+    "return_pct": -16.48,
     "cost_per_sheet": 546000,
-    "profit_loss": -97000
+    "profit_loss": -90000
   },
   "3094": {
     "name": "聯傑",
     "entry_date": "2026-09-16",
     "entry_price": 44.1,
-    "current_price": 38.95,
-    "return_pct": -11.68,
+    "current_price": 39.6,
+    "return_pct": -10.2,
     "cost_per_sheet": 44100,
-    "profit_loss": -5150
+    "profit_loss": -4500
   },
   "3504": {
     "name": "揚明光",
@@ -192,19 +192,19 @@
     "name": "州巧",
     "entry_date": "2026-09-16",
     "entry_price": 42.5,
-    "current_price": 45.5,
-    "return_pct": 7.06,
+    "current_price": 46.05,
+    "return_pct": 8.35,
     "cost_per_sheet": 42500,
-    "profit_loss": 3000
+    "profit_loss": 3550
   },
   "3605": {
     "name": "宏致",
     "entry_date": "2026-09-16",
     "entry_price": 130.5,
-    "current_price": 114.5,
-    "return_pct": -12.26,
+    "current_price": 125.5,
+    "return_pct": -3.83,
     "cost_per_sheet": 130500,
-    "profit_loss": -16000
+    "profit_loss": -5000
   },
   "4976": {
     "name": "佳凌",
@@ -219,109 +219,109 @@
     "name": "眾達-KY",
     "entry_date": "2026-09-16",
     "entry_price": 171.5,
-    "current_price": 141.0,
-    "return_pct": -17.78,
+    "current_price": 144.0,
+    "return_pct": -16.03,
     "cost_per_sheet": 171500,
-    "profit_loss": -30500
+    "profit_loss": -27500
   },
   "5608": {
     "name": "四維航",
     "entry_date": "2026-09-16",
     "entry_price": 16.75,
-    "current_price": 15.0,
-    "return_pct": -10.45,
+    "current_price": 15.2,
+    "return_pct": -9.25,
     "cost_per_sheet": 16750,
-    "profit_loss": -1750
+    "profit_loss": -1550
   },
   "5871": {
     "name": "中租-KY",
     "entry_date": "2026-09-16",
     "entry_price": 112.5,
-    "current_price": 95.1,
-    "return_pct": -15.47,
+    "current_price": 98.1,
+    "return_pct": -12.8,
     "cost_per_sheet": 112500,
-    "profit_loss": -17400
+    "profit_loss": -14400
   },
   "6168": {
     "name": "宏齊",
     "entry_date": "2026-09-16",
     "entry_price": 31.3,
-    "current_price": 26.3,
-    "return_pct": -15.97,
+    "current_price": 26.5,
+    "return_pct": -15.34,
     "cost_per_sheet": 31300,
-    "profit_loss": -5000
+    "profit_loss": -4800
   },
   "6213": {
     "name": "聯茂",
     "entry_date": "2026-09-16",
     "entry_price": 531.0,
-    "current_price": 517.0,
-    "return_pct": -2.64,
+    "current_price": 567.0,
+    "return_pct": 6.78,
     "cost_per_sheet": 531000,
-    "profit_loss": -14000
+    "profit_loss": 36000
   },
   "6214": {
     "name": "精誠",
     "entry_date": "2026-09-16",
     "entry_price": 191.5,
-    "current_price": 180.5,
-    "return_pct": -5.74,
+    "current_price": 183.0,
+    "return_pct": -4.44,
     "cost_per_sheet": 191500,
-    "profit_loss": -11000
+    "profit_loss": -8500
   },
   "6226": {
     "name": "光鼎",
     "entry_date": "2026-09-16",
     "entry_price": 39.9,
-    "current_price": 26.75,
-    "return_pct": -32.96,
+    "current_price": 27.1,
+    "return_pct": -32.08,
     "cost_per_sheet": 39900,
-    "profit_loss": -13150
+    "profit_loss": -12800
   },
   "6416": {
     "name": "瑞祺電通",
     "entry_date": "2026-09-16",
     "entry_price": 121.5,
-    "current_price": 122.5,
-    "return_pct": 0.82,
+    "current_price": 122.0,
+    "return_pct": 0.41,
     "cost_per_sheet": 121500,
-    "profit_loss": 1000
+    "profit_loss": 500
   },
   "6426": {
     "name": "統新",
     "entry_date": "2026-09-16",
     "entry_price": 330.0,
-    "current_price": 274.0,
-    "return_pct": -16.97,
+    "current_price": 285.0,
+    "return_pct": -13.64,
     "cost_per_sheet": 330000,
-    "profit_loss": -56000
+    "profit_loss": -45000
   },
   "8039": {
     "name": "台虹",
     "entry_date": "2026-09-16",
     "entry_price": 273.0,
-    "current_price": 168.0,
-    "return_pct": -38.46,
+    "current_price": 174.5,
+    "return_pct": -36.08,
     "cost_per_sheet": 273000,
-    "profit_loss": -105000
+    "profit_loss": -98500
   },
   "9945": {
     "name": "潤泰新",
     "entry_date": "2026-09-16",
     "entry_price": 28.15,
-    "current_price": 25.5,
-    "return_pct": -9.41,
+    "current_price": 25.8,
+    "return_pct": -8.35,
     "cost_per_sheet": 28150,
-    "profit_loss": -2650
+    "profit_loss": -2350
   },
   "2221": {
     "name": "大甲",
     "entry_date": "2026-09-16",
     "entry_price": 105.5,
-    "current_price": 126.0,
-    "return_pct": 19.43,
+    "current_price": 128.0,
+    "return_pct": 21.33,
     "cost_per_sheet": 105500,
-    "profit_loss": 20500
+    "profit_loss": 22500
   },
   "3066": {
     "name": "李洲",
@@ -336,19 +336,19 @@
     "name": "聯亞",
     "entry_date": "2026-09-16",
     "entry_price": 2830.0,
-    "current_price": 1710.0,
-    "return_pct": -39.58,
+    "current_price": 1830.0,
+    "return_pct": -35.34,
     "cost_per_sheet": 2830000,
-    "profit_loss": -1120000
+    "profit_loss": -1000000
   },
   "3441": {
     "name": "聯一光",
     "entry_date": "2026-09-16",
     "entry_price": 186.0,
-    "current_price": 171.5,
-    "return_pct": -7.8,
+    "current_price": 172.0,
+    "return_pct": -7.53,
     "cost_per_sheet": 186000,
-    "profit_loss": -14500
+    "profit_loss": -14000
   },
   "3490": {
     "name": "單井",
@@ -363,19 +363,19 @@
     "name": "陽程",
     "entry_date": "2026-09-16",
     "entry_price": 189.0,
-    "current_price": 162.0,
-    "return_pct": -14.29,
+    "current_price": 170.0,
+    "return_pct": -10.05,
     "cost_per_sheet": 189000,
-    "profit_loss": -27000
+    "profit_loss": -19000
   },
   "6218": {
     "name": "豪勉",
     "entry_date": "2026-09-16",
     "entry_price": 54.1,
-    "current_price": 33.85,
-    "return_pct": -37.43,
+    "current_price": 34.9,
+    "return_pct": -35.49,
     "cost_per_sheet": 54100,
-    "profit_loss": -20250
+    "profit_loss": -19200
   },
   "6530": {
     "name": "創威",
@@ -408,118 +408,118 @@
     "name": "巨有科技",
     "entry_date": "2026-09-16",
     "entry_price": 260.0,
-    "current_price": 213.5,
-    "return_pct": -17.88,
+    "current_price": 216.0,
+    "return_pct": -16.92,
     "cost_per_sheet": 260000,
-    "profit_loss": -46500
+    "profit_loss": -44000
   },
   "1312": {
     "name": "國喬",
     "entry_date": "2026-09-16",
     "entry_price": 14.8,
-    "current_price": 10.55,
+    "current_price": 10.85,
     "cost_per_sheet": 14800,
-    "profit_loss": -4250,
-    "return_pct": -28.72
+    "profit_loss": -3950,
+    "return_pct": -26.69
   },
   "1605": {
     "name": "華新",
     "entry_date": "2026-09-16",
     "entry_price": 36.75,
-    "current_price": 30.05,
+    "current_price": 30.3,
     "cost_per_sheet": 36750,
-    "profit_loss": -6700,
-    "return_pct": -18.23
+    "profit_loss": -6450,
+    "return_pct": -17.55
   },
   "1904": {
     "name": "正隆",
     "entry_date": "2026-09-16",
     "entry_price": 24.6,
-    "current_price": 20.05,
+    "current_price": 20.0,
     "cost_per_sheet": 24600,
-    "profit_loss": -4550,
-    "return_pct": -18.5
+    "profit_loss": -4600,
+    "return_pct": -18.7
   },
   "2006": {
     "name": "東和鋼鐵",
     "entry_date": "2026-09-16",
     "entry_price": 81.7,
-    "current_price": 84.8,
+    "current_price": 83.7,
     "cost_per_sheet": 81700,
-    "profit_loss": 3100,
-    "return_pct": 3.79
+    "profit_loss": 2000,
+    "return_pct": 2.45
   },
   "2027": {
     "name": "大成鋼",
     "entry_date": "2026-09-16",
     "entry_price": 46.2,
-    "current_price": 44.5,
+    "current_price": 45.8,
     "cost_per_sheet": 46200,
-    "profit_loss": -1700,
-    "return_pct": -3.68
+    "profit_loss": -400,
+    "return_pct": -0.87
   },
   "2034": {
     "name": "允強",
     "entry_date": "2026-09-16",
     "entry_price": 20.6,
-    "current_price": 21.4,
+    "current_price": 21.55,
     "cost_per_sheet": 20600,
-    "profit_loss": 800,
-    "return_pct": 3.88
+    "profit_loss": 950,
+    "return_pct": 4.61
   },
   "2338": {
     "name": "光罩",
     "entry_date": "2026-09-16",
     "entry_price": 50.7,
-    "current_price": 36.6,
+    "current_price": 36.7,
     "cost_per_sheet": 50700,
-    "profit_loss": -14100,
-    "return_pct": -27.81
+    "profit_loss": -14000,
+    "return_pct": -27.61
   },
   "2408": {
     "name": "南亞科",
     "entry_date": "2026-09-16",
     "entry_price": 488.5,
-    "current_price": 365.5,
+    "current_price": 369.0,
     "cost_per_sheet": 488500,
-    "profit_loss": -123000,
-    "return_pct": -25.18
+    "profit_loss": -119500,
+    "return_pct": -24.46
   },
   "2542": {
     "name": "興富發",
     "entry_date": "2026-09-16",
     "entry_price": 45.85,
-    "current_price": 38.1,
+    "current_price": 38.95,
     "cost_per_sheet": 45850,
-    "profit_loss": -7750,
-    "return_pct": -16.9
+    "profit_loss": -6900,
+    "return_pct": -15.05
   },
   "2887": {
     "name": "台新新光金",
     "entry_date": "2026-09-16",
     "entry_price": 44.25,
-    "current_price": 33.65,
+    "current_price": 33.85,
     "cost_per_sheet": 44250,
-    "profit_loss": -10600,
-    "return_pct": -23.95
+    "profit_loss": -10400,
+    "return_pct": -23.5
   },
   "3231": {
     "name": "緯創",
     "entry_date": "2026-09-16",
     "entry_price": 184.5,
-    "current_price": 165.0,
+    "current_price": 167.0,
     "cost_per_sheet": 184500,
-    "profit_loss": -19500,
-    "return_pct": -10.57
+    "profit_loss": -17500,
+    "return_pct": -9.49
   },
   "3443": {
     "name": "創意",
     "entry_date": "2026-09-16",
     "entry_price": 6275.0,
-    "current_price": 6400.0,
+    "current_price": 6620.0,
     "cost_per_sheet": 6275000,
-    "profit_loss": 125000,
-    "return_pct": 1.99
+    "profit_loss": 345000,
+    "return_pct": 5.5
   },
   "6141": {
     "name": "柏承",
@@ -534,127 +534,127 @@
     "name": "台郡",
     "entry_date": "2026-09-16",
     "entry_price": 65.1,
-    "current_price": 65.5,
+    "current_price": 66.7,
     "cost_per_sheet": 65100,
-    "profit_loss": 400,
-    "return_pct": 0.61
+    "profit_loss": 1600,
+    "return_pct": 2.46
   },
   "8103": {
     "name": "瀚荃",
     "entry_date": "2026-09-16",
     "entry_price": 120.5,
-    "current_price": 82.6,
+    "current_price": 86.0,
     "cost_per_sheet": 120500,
-    "profit_loss": -37900,
-    "return_pct": -31.45
+    "profit_loss": -34500,
+    "return_pct": -28.63
   },
   "9933": {
     "name": "中鼎",
     "entry_date": "2026-09-16",
     "entry_price": 42.7,
-    "current_price": 59.2,
+    "current_price": 61.5,
     "cost_per_sheet": 42700,
-    "profit_loss": 16500,
-    "return_pct": 38.64
+    "profit_loss": 18800,
+    "return_pct": 44.03
   },
   "4979": {
     "name": "華星光",
     "entry_date": "2026-09-16",
     "entry_price": 539.0,
-    "current_price": 311.5,
+    "current_price": 334.0,
     "cost_per_sheet": 539000,
-    "profit_loss": -227500,
-    "return_pct": -42.21
+    "profit_loss": -205000,
+    "return_pct": -38.03
   },
   "6179": {
     "name": "亞通",
     "entry_date": "2026-09-16",
     "entry_price": 37.75,
-    "current_price": 26.6,
+    "current_price": 27.3,
     "cost_per_sheet": 37750,
-    "profit_loss": -11150,
-    "return_pct": -29.54
+    "profit_loss": -10450,
+    "return_pct": -27.68
   },
   "2377": {
     "name": "微星",
     "entry_date": "2026-09-16",
     "entry_price": 153.5,
-    "current_price": 127.0,
+    "current_price": 131.5,
     "cost_per_sheet": 153500,
-    "profit_loss": -26500,
-    "return_pct": -17.26
+    "profit_loss": -22000,
+    "return_pct": -14.33
   },
   "2395": {
     "name": "研華",
     "entry_date": "2026-09-16",
     "entry_price": 695.0,
-    "current_price": 617.0,
+    "current_price": 638.0,
     "cost_per_sheet": 695000,
-    "profit_loss": -78000,
-    "return_pct": -11.22
+    "profit_loss": -57000,
+    "return_pct": -8.2
   },
   "2633": {
     "name": "台灣高鐵",
     "entry_date": "2026-09-16",
     "entry_price": 25.95,
-    "current_price": 25.2,
+    "current_price": 25.35,
     "cost_per_sheet": 25950,
-    "profit_loss": -750,
-    "return_pct": -2.89
+    "profit_loss": -600,
+    "return_pct": -2.31
   },
   "2634": {
     "name": "漢翔",
     "entry_date": "2026-09-16",
     "entry_price": 65.0,
-    "current_price": 48.15,
+    "current_price": 49.3,
     "cost_per_sheet": 65000,
-    "profit_loss": -16850,
-    "return_pct": -25.92
+    "profit_loss": -15700,
+    "return_pct": -24.15
   },
   "2889": {
     "name": "國票金",
     "entry_date": "2026-09-16",
     "entry_price": 17.3,
-    "current_price": 14.3,
+    "current_price": 14.45,
     "cost_per_sheet": 17300,
-    "profit_loss": -3000,
-    "return_pct": -17.34
+    "profit_loss": -2850,
+    "return_pct": -16.47
   },
   "2890": {
     "name": "永豐金",
     "entry_date": "2026-09-16",
     "entry_price": 45.3,
-    "current_price": 38.2,
+    "current_price": 39.0,
     "cost_per_sheet": 45300,
-    "profit_loss": -7100,
-    "return_pct": -15.67
+    "profit_loss": -6300,
+    "return_pct": -13.91
   },
   "3532": {
     "name": "台勝科",
     "entry_date": "2026-09-16",
     "entry_price": 440.0,
-    "current_price": 225.0,
+    "current_price": 223.0,
     "cost_per_sheet": 440000,
-    "profit_loss": -215000,
-    "return_pct": -48.86
+    "profit_loss": -217000,
+    "return_pct": -49.32
   },
   "4967": {
     "name": "十銓",
     "entry_date": "2026-09-16",
     "entry_price": 275.0,
-    "current_price": 238.0,
+    "current_price": 239.0,
     "cost_per_sheet": 275000,
-    "profit_loss": -37000,
-    "return_pct": -13.45
+    "profit_loss": -36000,
+    "return_pct": -13.09
   },
   "6108": {
     "name": "競國",
     "entry_date": "2026-09-16",
     "entry_price": 23.0,
-    "current_price": 35.65,
+    "current_price": 38.85,
     "cost_per_sheet": 23000,
-    "profit_loss": 12650,
-    "return_pct": 55.0
+    "profit_loss": 15850,
+    "return_pct": 68.91
   },
   "6206": {
     "name": "飛捷",
@@ -669,55 +669,55 @@
     "name": "騰輝電子-KY",
     "entry_date": "2026-09-16",
     "entry_price": 304.0,
-    "current_price": 431.0,
+    "current_price": 452.5,
     "cost_per_sheet": 304000,
-    "profit_loss": 127000,
-    "return_pct": 41.78
+    "profit_loss": 148500,
+    "return_pct": 48.85
   },
   "6173": {
     "name": "信昌電",
     "entry_date": "2026-09-16",
     "entry_price": 315.0,
-    "current_price": 181.0,
+    "current_price": 193.5,
     "cost_per_sheet": 315000,
-    "profit_loss": -134000,
-    "return_pct": -42.54
+    "profit_loss": -121500,
+    "return_pct": -38.57
   },
   "6547": {
     "name": "高端疫苗",
     "entry_date": "2026-09-16",
     "entry_price": 60.5,
-    "current_price": 41.25,
+    "current_price": 42.0,
     "cost_per_sheet": 60500,
-    "profit_loss": -19250,
-    "return_pct": -31.82
+    "profit_loss": -18500,
+    "return_pct": -30.58
   },
   "1101": {
     "name": "台泥",
     "entry_date": "2026-09-17",
     "entry_price": 24.1,
-    "current_price": 24.95,
+    "current_price": 25.0,
     "cost_per_sheet": 24100,
-    "profit_loss": 850,
-    "return_pct": 3.53
+    "profit_loss": 900,
+    "return_pct": 3.73
   },
   "1303": {
     "name": "南亞",
     "entry_date": "2026-09-17",
     "entry_price": 235.0,
-    "current_price": 260.5,
+    "current_price": 274.5,
     "cost_per_sheet": 235000,
-    "profit_loss": 25500,
-    "return_pct": 10.85
+    "profit_loss": 39500,
+    "return_pct": 16.81
   },
   "1314": {
     "name": "中石化",
     "entry_date": "2026-09-17",
     "entry_price": 8.52,
-    "current_price": 6.79,
+    "current_price": 6.89,
     "cost_per_sheet": 8520,
-    "profit_loss": -1730,
-    "return_pct": -20.31
+    "profit_loss": -1630,
+    "return_pct": -19.13
   },
   "1455": {
     "name": "集盛",
@@ -732,64 +732,64 @@
     "name": "中砂",
     "entry_date": "2026-09-17",
     "entry_price": 812.0,
-    "current_price": 736.0,
+    "current_price": 762.0,
     "cost_per_sheet": 812000,
-    "profit_loss": -76000,
-    "return_pct": -9.36
+    "profit_loss": -50000,
+    "return_pct": -6.16
   },
   "2301": {
     "name": "光寶科",
     "entry_date": "2026-09-17",
     "entry_price": 279.5,
-    "current_price": 212.0,
+    "current_price": 230.0,
     "cost_per_sheet": 279500,
-    "profit_loss": -67500,
-    "return_pct": -24.15
+    "profit_loss": -49500,
+    "return_pct": -17.71
   },
   "2324": {
     "name": "仁寶",
     "entry_date": "2026-09-17",
     "entry_price": 37.85,
-    "current_price": 26.4,
+    "current_price": 26.85,
     "cost_per_sheet": 37850,
-    "profit_loss": -11450,
-    "return_pct": -30.25
+    "profit_loss": -11000,
+    "return_pct": -29.06
   },
   "2357": {
     "name": "華碩",
     "entry_date": "2026-09-17",
     "entry_price": 958.0,
-    "current_price": 802.0,
+    "current_price": 818.0,
     "cost_per_sheet": 958000,
-    "profit_loss": -156000,
-    "return_pct": -16.28
+    "profit_loss": -140000,
+    "return_pct": -14.61
   },
   "2409": {
     "name": "友達",
     "entry_date": "2026-09-17",
     "entry_price": 30.25,
-    "current_price": 26.2,
+    "current_price": 26.8,
     "cost_per_sheet": 30250,
-    "profit_loss": -4050,
-    "return_pct": -13.39
+    "profit_loss": -3450,
+    "return_pct": -11.4
   },
   "2421": {
     "name": "建準",
     "entry_date": "2026-09-17",
     "entry_price": 165.0,
-    "current_price": 127.5,
+    "current_price": 130.0,
     "cost_per_sheet": 165000,
-    "profit_loss": -37500,
-    "return_pct": -22.73
+    "profit_loss": -35000,
+    "return_pct": -21.21
   },
   "2455": {
     "name": "全新",
     "entry_date": "2026-09-17",
     "entry_price": 554.0,
-    "current_price": 345.5,
+    "current_price": 361.0,
     "cost_per_sheet": 554000,
-    "profit_loss": -208500,
-    "return_pct": -37.64
+    "profit_loss": -193000,
+    "return_pct": -34.84
   },
   "2520": {
     "name": "冠德",
@@ -804,82 +804,82 @@
     "name": "長榮航",
     "entry_date": "2026-09-17",
     "entry_price": 41.6,
-    "current_price": 46.9,
+    "current_price": 46.75,
     "cost_per_sheet": 41600,
-    "profit_loss": 5300,
-    "return_pct": 12.74
+    "profit_loss": 5150,
+    "return_pct": 12.38
   },
   "2801": {
     "name": "彰銀",
     "entry_date": "2026-09-17",
     "entry_price": 29.35,
-    "current_price": 25.6,
+    "current_price": 26.0,
     "cost_per_sheet": 29350,
-    "profit_loss": -3750,
-    "return_pct": -12.78
+    "profit_loss": -3350,
+    "return_pct": -11.41
   },
   "2880": {
     "name": "華南金",
     "entry_date": "2026-09-17",
     "entry_price": 47.8,
-    "current_price": 41.5,
+    "current_price": 41.6,
     "cost_per_sheet": 47800,
-    "profit_loss": -6300,
-    "return_pct": -13.18
+    "profit_loss": -6200,
+    "return_pct": -12.97
   },
   "2883": {
     "name": "凱基金",
     "entry_date": "2026-09-17",
     "entry_price": 39.85,
-    "current_price": 30.15,
+    "current_price": 30.3,
     "cost_per_sheet": 39850,
-    "profit_loss": -9700,
-    "return_pct": -24.34
+    "profit_loss": -9550,
+    "return_pct": -23.96
   },
   "3017": {
     "name": "奇鋐",
     "entry_date": "2026-09-17",
     "entry_price": 3305.0,
-    "current_price": 2840.0,
+    "current_price": 3045.0,
     "cost_per_sheet": 3305000,
-    "profit_loss": -465000,
-    "return_pct": -14.07
+    "profit_loss": -260000,
+    "return_pct": -7.87
   },
   "3044": {
     "name": "健鼎",
     "entry_date": "2026-09-17",
     "entry_price": 518.0,
-    "current_price": 532.0,
+    "current_price": 536.0,
     "cost_per_sheet": 518000,
-    "profit_loss": 14000,
-    "return_pct": 2.7
+    "profit_loss": 18000,
+    "return_pct": 3.47
   },
   "3450": {
     "name": "聯鈞",
     "entry_date": "2026-09-17",
     "entry_price": 548.0,
-    "current_price": 308.5,
+    "current_price": 327.0,
     "cost_per_sheet": 548000,
-    "profit_loss": -239500,
-    "return_pct": -43.7
+    "profit_loss": -221000,
+    "return_pct": -40.33
   },
   "3653": {
     "name": "健策",
     "entry_date": "2026-09-17",
     "entry_price": 5575.0,
-    "current_price": 5085.0,
+    "current_price": 5415.0,
     "cost_per_sheet": 5575000,
-    "profit_loss": -490000,
-    "return_pct": -8.79
+    "profit_loss": -160000,
+    "return_pct": -2.87
   },
   "4938": {
     "name": "和碩",
     "entry_date": "2026-09-17",
     "entry_price": 90.0,
-    "current_price": 84.6,
+    "current_price": 86.6,
     "cost_per_sheet": 90000,
-    "profit_loss": -5400,
-    "return_pct": -6.0
+    "profit_loss": -3400,
+    "return_pct": -3.78
   },
   "6133": {
     "name": "金橋",
@@ -894,46 +894,46 @@
     "name": "晶心科",
     "entry_date": "2026-09-17",
     "entry_price": 251.5,
-    "current_price": 219.5,
+    "current_price": 228.5,
     "cost_per_sheet": 251500,
-    "profit_loss": -32000,
-    "return_pct": -12.72
+    "profit_loss": -23000,
+    "return_pct": -9.15
   },
   "6805": {
     "name": "富世達",
     "entry_date": "2026-09-17",
     "entry_price": 2165.0,
-    "current_price": 1900.0,
+    "current_price": 1950.0,
     "cost_per_sheet": 2165000,
-    "profit_loss": -265000,
-    "return_pct": -12.24
+    "profit_loss": -215000,
+    "return_pct": -9.93
   },
   "6933": {
     "name": "AMAX-KY",
     "entry_date": "2026-09-17",
     "entry_price": 324.5,
-    "current_price": 281.5,
+    "current_price": 295.5,
     "cost_per_sheet": 324500,
-    "profit_loss": -43000,
-    "return_pct": -13.25
+    "profit_loss": -29000,
+    "return_pct": -8.94
   },
   "0056": {
     "name": "元大高股息",
     "entry_date": "2026-09-17",
     "entry_price": 56.35,
-    "current_price": 48.38,
+    "current_price": 48.99,
     "cost_per_sheet": 56350,
-    "profit_loss": -7970,
-    "return_pct": -14.14
+    "profit_loss": -7360,
+    "return_pct": -13.06
   },
   "3141": {
     "name": "晶宏",
     "entry_date": "2026-09-17",
     "entry_price": 96.1,
-    "current_price": 62.9,
+    "current_price": 64.5,
     "cost_per_sheet": 96100,
-    "profit_loss": -33200,
-    "return_pct": -34.55
+    "profit_loss": -31600,
+    "return_pct": -32.88
   },
   "3176": {
     "name": "基亞",
@@ -948,19 +948,19 @@
     "name": "光環",
     "entry_date": "2026-09-17",
     "entry_price": 183.5,
-    "current_price": 126.0,
+    "current_price": 135.0,
     "cost_per_sheet": 183500,
-    "profit_loss": -57500,
-    "return_pct": -31.34
+    "profit_loss": -48500,
+    "return_pct": -26.43
   },
   "3324": {
     "name": "雙鴻",
     "entry_date": "2026-09-17",
     "entry_price": 1400.0,
-    "current_price": 905.0,
+    "current_price": 983.0,
     "cost_per_sheet": 1400000,
-    "profit_loss": -495000,
-    "return_pct": -35.36
+    "profit_loss": -417000,
+    "return_pct": -29.79
   },
   "3339": {
     "name": "泰谷",
@@ -975,46 +975,46 @@
     "name": "先進光",
     "entry_date": "2026-09-17",
     "entry_price": 181.5,
-    "current_price": 99.7,
+    "current_price": 102.5,
     "cost_per_sheet": 181500,
-    "profit_loss": -81800,
-    "return_pct": -45.07
+    "profit_loss": -79000,
+    "return_pct": -43.53
   },
   "3693": {
     "name": "營邦",
     "entry_date": "2026-09-17",
     "entry_price": 710.0,
-    "current_price": 503.0,
+    "current_price": 541.0,
     "cost_per_sheet": 710000,
-    "profit_loss": -207000,
-    "return_pct": -29.15
+    "profit_loss": -169000,
+    "return_pct": -23.8
   },
   "4908": {
     "name": "前鼎",
     "entry_date": "2026-09-17",
     "entry_price": 251.5,
-    "current_price": 145.0,
+    "current_price": 151.0,
     "cost_per_sheet": 251500,
-    "profit_loss": -106500,
-    "return_pct": -42.35
+    "profit_loss": -100500,
+    "return_pct": -39.96
   },
   "4939": {
     "name": "亞電",
     "entry_date": "2026-09-17",
     "entry_price": 81.8,
-    "current_price": 49.85,
+    "current_price": 50.5,
     "cost_per_sheet": 81800,
-    "profit_loss": -31950,
-    "return_pct": -39.06
+    "profit_loss": -31300,
+    "return_pct": -38.26
   },
   "6187": {
     "name": "萬潤",
     "entry_date": "2026-09-17",
     "entry_price": 1270.0,
-    "current_price": 844.0,
+    "current_price": 857.0,
     "cost_per_sheet": 1270000,
-    "profit_loss": -426000,
-    "return_pct": -33.54
+    "profit_loss": -413000,
+    "return_pct": -32.52
   },
   "6227": {
     "name": "茂綸",
@@ -1029,28 +1029,28 @@
     "name": "漢達",
     "entry_date": "2026-09-17",
     "entry_price": 147.0,
-    "current_price": 86.1,
+    "current_price": 85.6,
     "cost_per_sheet": 147000,
-    "profit_loss": -60900,
-    "return_pct": -41.43
+    "profit_loss": -61400,
+    "return_pct": -41.77
   },
   "6727": {
     "name": "亞泰金屬",
     "entry_date": "2026-09-17",
     "entry_price": 504.0,
-    "current_price": 301.0,
+    "current_price": 327.0,
     "cost_per_sheet": 504000,
-    "profit_loss": -203000,
-    "return_pct": -40.28
+    "profit_loss": -177000,
+    "return_pct": -35.12
   },
   "1909": {
     "name": "榮成",
     "entry_date": "2026-09-17",
     "entry_price": 10.3,
-    "current_price": 8.11,
+    "current_price": 8.2,
     "cost_per_sheet": 10300,
-    "profit_loss": -2190,
-    "return_pct": -21.26
+    "profit_loss": -2100,
+    "return_pct": -20.39
   },
   "2069": {
     "name": "運錩",
@@ -1065,10 +1065,10 @@
     "name": "中華電",
     "entry_date": "2026-09-17",
     "entry_price": 145.0,
-    "current_price": 162.5,
+    "current_price": 159.5,
     "cost_per_sheet": 145000,
-    "profit_loss": 17500,
-    "return_pct": 12.07
+    "profit_loss": 14500,
+    "return_pct": 10.0
   },
   "2612": {
     "name": "中航",
@@ -1083,55 +1083,55 @@
     "name": "中再保",
     "entry_date": "2026-09-17",
     "entry_price": 47.0,
-    "current_price": 41.05,
+    "current_price": 42.1,
     "cost_per_sheet": 47000,
-    "profit_loss": -5950,
-    "return_pct": -12.66
+    "profit_loss": -4900,
+    "return_pct": -10.43
   },
   "6668": {
     "name": "中揚光",
     "entry_date": "2026-09-17",
     "entry_price": 44.8,
-    "current_price": 39.65,
+    "current_price": 39.8,
     "cost_per_sheet": 44800,
-    "profit_loss": -5150,
-    "return_pct": -11.5
+    "profit_loss": -5000,
+    "return_pct": -11.16
   },
   "1402": {
     "name": "遠東新",
     "entry_date": "2026-09-18",
     "entry_price": 27.9,
-    "current_price": 25.8,
+    "current_price": 26.45,
     "cost_per_sheet": 27900,
-    "profit_loss": -2100,
-    "return_pct": -7.53
+    "profit_loss": -1450,
+    "return_pct": -5.2
   },
   "2454": {
     "name": "聯發科",
     "entry_date": "2026-09-18",
     "entry_price": 4705.0,
-    "current_price": 4010.0,
+    "current_price": 3995.0,
     "cost_per_sheet": 4705000,
-    "profit_loss": -695000,
-    "return_pct": -14.77
+    "profit_loss": -710000,
+    "return_pct": -15.09
   },
   "3055": {
     "name": "蔚華科",
     "entry_date": "2026-09-18",
     "entry_price": 171.0,
-    "current_price": 116.5,
+    "current_price": 125.5,
     "cost_per_sheet": 171000,
-    "profit_loss": -54500,
-    "return_pct": -31.87
+    "profit_loss": -45500,
+    "return_pct": -26.61
   },
   "6112": {
     "name": "邁達特",
     "entry_date": "2026-09-18",
     "entry_price": 52.6,
-    "current_price": 47.0,
+    "current_price": 51.7,
     "cost_per_sheet": 52600,
-    "profit_loss": -5600,
-    "return_pct": -10.65
+    "profit_loss": -900,
+    "return_pct": -1.71
   },
   "1434": {
     "name": "福懋",
@@ -1164,55 +1164,55 @@
     "name": "中華化",
     "entry_date": "2026-09-22",
     "entry_price": 106.0,
-    "current_price": 72.2,
+    "current_price": 74.5,
     "cost_per_sheet": 106000,
-    "profit_loss": -33800,
-    "return_pct": -31.89
+    "profit_loss": -31500,
+    "return_pct": -29.72
   },
   "4927": {
     "name": "泰鼎-KY",
     "entry_date": "2026-09-22",
     "entry_price": 43.5,
-    "current_price": 45.4,
+    "current_price": 49.0,
     "cost_per_sheet": 43500,
-    "profit_loss": 1900,
-    "return_pct": 4.37
+    "profit_loss": 5500,
+    "return_pct": 12.64
   },
   "2464": {
     "name": "盟立",
     "entry_date": "2026-09-23",
     "entry_price": 195.0,
-    "current_price": 172.0,
+    "current_price": 180.0,
     "cost_per_sheet": 195000,
-    "profit_loss": -23000,
-    "return_pct": -11.79
+    "profit_loss": -15000,
+    "return_pct": -7.69
   },
   "6830": {
     "name": "汎銓",
     "entry_date": "2026-09-23",
     "entry_price": 545.0,
-    "current_price": 368.0,
+    "current_price": 398.5,
     "cost_per_sheet": 545000,
-    "profit_loss": -177000,
-    "return_pct": -32.48
+    "profit_loss": -146500,
+    "return_pct": -26.88
   },
   "9921": {
     "name": "巨大",
     "entry_date": "2026-09-23",
     "entry_price": 90.3,
-    "current_price": 75.7,
+    "current_price": 79.2,
     "cost_per_sheet": 90300,
-    "profit_loss": -14600,
-    "return_pct": -16.17
+    "profit_loss": -11100,
+    "return_pct": -12.29
   },
   "5351": {
     "name": "鈺創",
     "entry_date": "2026-09-23",
     "entry_price": 109.5,
-    "current_price": 95.8,
+    "current_price": 99.6,
     "cost_per_sheet": 109500,
-    "profit_loss": -13700,
-    "return_pct": -12.51
+    "profit_loss": -9900,
+    "return_pct": -9.04
   },
   "8240": {
     "name": "華宏",
@@ -1227,55 +1227,55 @@
     "name": "台塑",
     "entry_date": "2026-09-24",
     "entry_price": 64.1,
-    "current_price": 61.5,
+    "current_price": 63.0,
     "cost_per_sheet": 64100,
-    "profit_loss": -2600,
-    "return_pct": -4.06
+    "profit_loss": -1100,
+    "return_pct": -1.72
   },
   "1308": {
     "name": "亞聚",
     "entry_date": "2026-09-24",
     "entry_price": 14.3,
-    "current_price": 11.35,
+    "current_price": 11.7,
     "cost_per_sheet": 14300,
-    "profit_loss": -2950,
-    "return_pct": -20.63
+    "profit_loss": -2600,
+    "return_pct": -18.18
   },
   "1326": {
     "name": "台化",
     "entry_date": "2026-09-24",
     "entry_price": 67.0,
-    "current_price": 65.3,
+    "current_price": 65.9,
     "cost_per_sheet": 67000,
-    "profit_loss": -1700,
-    "return_pct": -2.54
+    "profit_loss": -1100,
+    "return_pct": -1.64
   },
   "2436": {
     "name": "偉詮電",
     "entry_date": "2026-09-24",
     "entry_price": 72.4,
-    "current_price": 48.15,
+    "current_price": 49.25,
     "cost_per_sheet": 72400,
-    "profit_loss": -24250,
-    "return_pct": -33.49
+    "profit_loss": -23150,
+    "return_pct": -31.98
   },
   "2465": {
     "name": "麗臺",
     "entry_date": "2026-09-24",
     "entry_price": 88.9,
-    "current_price": 121.0,
+    "current_price": 134.0,
     "cost_per_sheet": 88900,
-    "profit_loss": 32100,
-    "return_pct": 36.11
+    "profit_loss": 45100,
+    "return_pct": 50.73
   },
   "3022": {
     "name": "威強電",
     "entry_date": "2026-09-24",
     "entry_price": 93.1,
-    "current_price": 90.8,
+    "current_price": 74.9,
     "cost_per_sheet": 93100,
-    "profit_loss": -2300,
-    "return_pct": -2.47
+    "profit_loss": -18200,
+    "return_pct": -19.55
   },
   "3031": {
     "name": "佰鴻",
@@ -1290,19 +1290,19 @@
     "name": "GIS-KY",
     "entry_date": "2026-09-24",
     "entry_price": 81.3,
-    "current_price": 72.0,
+    "current_price": 71.8,
     "cost_per_sheet": 81300,
-    "profit_loss": -9300,
-    "return_pct": -11.44
+    "profit_loss": -9500,
+    "return_pct": -11.69
   },
   "3354": {
     "name": "律勝",
     "entry_date": "2026-09-24",
     "entry_price": 30.0,
-    "current_price": 30.4,
+    "current_price": 31.05,
     "cost_per_sheet": 30000,
-    "profit_loss": 400,
-    "return_pct": 1.33
+    "profit_loss": 1050,
+    "return_pct": 3.5
   },
   "3680": {
     "name": "家登",
@@ -1317,28 +1317,28 @@
     "name": "南紡",
     "entry_date": "2026-09-29",
     "entry_price": 13.3,
-    "current_price": 11.2,
+    "current_price": 11.3,
     "cost_per_sheet": 13300,
-    "profit_loss": -2100,
-    "return_pct": -15.79
+    "profit_loss": -2000,
+    "return_pct": -15.04
   },
   "3006": {
     "name": "晶豪科",
     "entry_date": "2026-09-29",
     "entry_price": 285.0,
-    "current_price": 207.0,
+    "current_price": 221.0,
     "cost_per_sheet": 285000,
-    "profit_loss": -78000,
-    "return_pct": -27.37
+    "profit_loss": -64000,
+    "return_pct": -22.46
   },
   "3014": {
     "name": "聯陽",
     "entry_date": "2026-09-29",
     "entry_price": 143.5,
-    "current_price": 126.5,
+    "current_price": 129.0,
     "cost_per_sheet": 143500,
-    "profit_loss": -17000,
-    "return_pct": -11.85
+    "profit_loss": -14500,
+    "return_pct": -10.1
   },
   "3591": {
     "name": "艾笛森",
@@ -1353,10 +1353,10 @@
     "name": "光鋐",
     "entry_date": "2026-09-29",
     "entry_price": 46.0,
-    "current_price": 30.75,
+    "current_price": 30.9,
     "cost_per_sheet": 46000,
-    "profit_loss": -15250,
-    "return_pct": -33.15
+    "profit_loss": -15100,
+    "return_pct": -32.83
   },
   "6603": {
     "name": "富強鑫",
@@ -1371,37 +1371,37 @@
     "name": "聯成",
     "entry_date": "2026-09-30",
     "entry_price": 12.3,
-    "current_price": 10.45,
+    "current_price": 10.55,
     "cost_per_sheet": 12300,
-    "profit_loss": -1850,
-    "return_pct": -15.04
+    "profit_loss": -1750,
+    "return_pct": -14.23
   },
   "2104": {
     "name": "國際中橡",
     "entry_date": "2026-09-30",
     "entry_price": 11.15,
-    "current_price": 8.86,
+    "current_price": 9.1,
     "cost_per_sheet": 11150,
-    "profit_loss": -2290,
-    "return_pct": -20.54
+    "profit_loss": -2050,
+    "return_pct": -18.39
   },
   "3037": {
     "name": "欣興",
     "entry_date": "2026-09-30",
     "entry_price": 1175.0,
-    "current_price": 766.0,
+    "current_price": 826.0,
     "cost_per_sheet": 1175000,
-    "profit_loss": -409000,
-    "return_pct": -34.81
+    "profit_loss": -349000,
+    "return_pct": -29.7
   },
   "3189": {
     "name": "景碩",
     "entry_date": "2026-09-30",
     "entry_price": 970.0,
-    "current_price": 583.0,
+    "current_price": 620.0,
     "cost_per_sheet": 970000,
-    "profit_loss": -387000,
-    "return_pct": -39.9
+    "profit_loss": -350000,
+    "return_pct": -36.08
   },
   "1721": {
     "name": "國慶科技",
@@ -1416,10 +1416,10 @@
     "name": "中鋼",
     "entry_date": "2026-10-02",
     "entry_price": 19.0,
-    "current_price": 17.5,
+    "current_price": 17.65,
     "cost_per_sheet": 19000,
-    "profit_loss": -1500,
-    "return_pct": -7.89
+    "profit_loss": -1350,
+    "return_pct": -7.11
   },
   "2444": {
     "name": "兆勁",
@@ -1434,46 +1434,46 @@
     "name": "國泰金",
     "entry_date": "2026-10-02",
     "entry_price": 111.5,
-    "current_price": 101.5,
+    "current_price": 100.5,
     "cost_per_sheet": 111500,
-    "profit_loss": -10000,
-    "return_pct": -8.97
+    "profit_loss": -11000,
+    "return_pct": -9.87
   },
   "3045": {
     "name": "台灣大",
     "entry_date": "2026-10-02",
     "entry_price": 122.0,
-    "current_price": 124.0,
+    "current_price": 121.0,
     "cost_per_sheet": 122000,
-    "profit_loss": 2000,
-    "return_pct": 1.64
+    "profit_loss": -1000,
+    "return_pct": -0.82
   },
   "3701": {
     "name": "大眾控",
     "entry_date": "2026-10-02",
     "entry_price": 55.4,
-    "current_price": 61.9,
+    "current_price": 66.8,
     "cost_per_sheet": 55400,
-    "profit_loss": 6500,
-    "return_pct": 11.73
+    "profit_loss": 11400,
+    "return_pct": 20.58
   },
   "4566": {
     "name": "時碩工業",
     "entry_date": "2026-10-02",
     "entry_price": 75.8,
-    "current_price": 65.1,
+    "current_price": 67.3,
     "cost_per_sheet": 75800,
-    "profit_loss": -10700,
-    "return_pct": -14.12
+    "profit_loss": -8500,
+    "return_pct": -11.21
   },
   "5880": {
     "name": "合庫金",
     "entry_date": "2026-10-02",
     "entry_price": 26.15,
-    "current_price": 26.35,
+    "current_price": 26.5,
     "cost_per_sheet": 26150,
-    "profit_loss": 200,
-    "return_pct": 0.76
+    "profit_loss": 350,
+    "return_pct": 1.34
   },
   "8215": {
     "name": "明基材",
@@ -1488,64 +1488,64 @@
     "name": "精材",
     "entry_date": "2026-10-02",
     "entry_price": 467.5,
-    "current_price": 361.0,
+    "current_price": 381.0,
     "cost_per_sheet": 467500,
-    "profit_loss": -106500,
-    "return_pct": -22.78
+    "profit_loss": -86500,
+    "return_pct": -18.5
   },
   "4743": {
     "name": "合一",
     "entry_date": "2026-10-02",
     "entry_price": 47.15,
-    "current_price": 37.85,
+    "current_price": 39.55,
     "cost_per_sheet": 47150,
-    "profit_loss": -9300,
-    "return_pct": -19.72
+    "profit_loss": -7600,
+    "return_pct": -16.12
   },
   "2884": {
     "name": "玉山金",
     "entry_date": "2026-10-06",
     "entry_price": 45.45,
-    "current_price": 38.9,
+    "current_price": 39.1,
     "cost_per_sheet": 45450,
-    "profit_loss": -6550,
-    "return_pct": -14.41
+    "profit_loss": -6350,
+    "return_pct": -13.97
   },
   "2886": {
     "name": "兆豐金",
     "entry_date": "2026-10-06",
     "entry_price": 49.3,
-    "current_price": 49.75,
+    "current_price": 48.0,
     "cost_per_sheet": 49300,
-    "profit_loss": 450,
-    "return_pct": 0.91
+    "profit_loss": -1300,
+    "return_pct": -2.64
   },
   "2892": {
     "name": "第一金",
     "entry_date": "2026-10-06",
     "entry_price": 38.55,
-    "current_price": 38.4,
+    "current_price": 37.9,
     "cost_per_sheet": 38550,
-    "profit_loss": -150,
-    "return_pct": -0.39
+    "profit_loss": -650,
+    "return_pct": -1.69
   },
   "3167": {
     "name": "大量",
     "entry_date": "2026-10-06",
     "entry_price": 1020.0,
-    "current_price": 677.0,
+    "current_price": 738.0,
     "cost_per_sheet": 1020000,
-    "profit_loss": -343000,
-    "return_pct": -33.63
+    "profit_loss": -282000,
+    "return_pct": -27.65
   },
   "8150": {
     "name": "南茂",
     "entry_date": "2026-10-06",
     "entry_price": 127.5,
-    "current_price": 75.5,
+    "current_price": 77.9,
     "cost_per_sheet": 127500,
-    "profit_loss": -52000,
-    "return_pct": -40.78
+    "profit_loss": -49600,
+    "return_pct": -38.9
   },
   "4556": {
     "name": "旭然",
@@ -1560,127 +1560,127 @@
     "name": "良維",
     "entry_date": "2026-10-06",
     "entry_price": 290.0,
-    "current_price": 178.5,
+    "current_price": 190.0,
     "cost_per_sheet": 290000,
-    "profit_loss": -111500,
-    "return_pct": -38.45
+    "profit_loss": -100000,
+    "return_pct": -34.48
   },
   "1102": {
     "name": "亞泥",
     "entry_date": "2026-10-07",
     "entry_price": 35.9,
-    "current_price": 32.5,
+    "current_price": 32.55,
     "cost_per_sheet": 35900,
-    "profit_loss": -3400,
-    "return_pct": -9.47
+    "profit_loss": -3350,
+    "return_pct": -9.33
   },
   "1304": {
     "name": "台聚",
     "entry_date": "2026-10-07",
     "entry_price": 13.05,
-    "current_price": 10.25,
+    "current_price": 10.55,
     "cost_per_sheet": 13050,
-    "profit_loss": -2800,
-    "return_pct": -21.46
+    "profit_loss": -2500,
+    "return_pct": -19.16
   },
   "1305": {
     "name": "華夏",
     "entry_date": "2026-10-07",
     "entry_price": 12.9,
-    "current_price": 10.15,
+    "current_price": 10.2,
     "cost_per_sheet": 12900,
-    "profit_loss": -2750,
-    "return_pct": -21.32
+    "profit_loss": -2700,
+    "return_pct": -20.93
   },
   "2241": {
     "name": "艾姆勒",
     "entry_date": "2026-10-07",
     "entry_price": 52.0,
-    "current_price": 28.65,
+    "current_price": 30.1,
     "cost_per_sheet": 52000,
-    "profit_loss": -23350,
-    "return_pct": -44.9
+    "profit_loss": -21900,
+    "return_pct": -42.12
   },
   "2393": {
     "name": "億光",
     "entry_date": "2026-10-07",
     "entry_price": 68.0,
-    "current_price": 60.3,
+    "current_price": 60.2,
     "cost_per_sheet": 68000,
-    "profit_loss": -7700,
-    "return_pct": -11.32
+    "profit_loss": -7800,
+    "return_pct": -11.47
   },
   "2606": {
     "name": "裕民",
     "entry_date": "2026-10-07",
     "entry_price": 74.5,
-    "current_price": 68.9,
+    "current_price": 70.1,
     "cost_per_sheet": 74500,
-    "profit_loss": -5600,
-    "return_pct": -7.52
+    "profit_loss": -4400,
+    "return_pct": -5.91
   },
   "3518": {
     "name": "柏騰",
     "entry_date": "2026-10-07",
     "entry_price": 50.3,
-    "current_price": 35.3,
+    "current_price": 36.0,
     "cost_per_sheet": 50300,
-    "profit_loss": -15000,
-    "return_pct": -29.82
+    "profit_loss": -14300,
+    "return_pct": -28.43
   },
   "6278": {
     "name": "台表科",
     "entry_date": "2026-10-07",
     "entry_price": 250.5,
-    "current_price": 193.0,
+    "current_price": 203.0,
     "cost_per_sheet": 250500,
-    "profit_loss": -57500,
-    "return_pct": -22.95
+    "profit_loss": -47500,
+    "return_pct": -18.96
   },
   "2061": {
     "name": "風青",
     "entry_date": "2026-10-07",
     "entry_price": 68.4,
-    "current_price": 53.6,
+    "current_price": 54.2,
     "cost_per_sheet": 68400,
-    "profit_loss": -14800,
-    "return_pct": -21.64
+    "profit_loss": -14200,
+    "return_pct": -20.76
   },
   "2201": {
     "name": "裕隆",
     "entry_date": "2026-10-08",
     "entry_price": 28.9,
-    "current_price": 24.25,
+    "current_price": 24.65,
     "cost_per_sheet": 28900,
-    "profit_loss": -4650,
-    "return_pct": -16.09
+    "profit_loss": -4250,
+    "return_pct": -14.71
   },
   "6271": {
     "name": "同欣電",
     "entry_date": "2026-10-08",
     "entry_price": 245.5,
-    "current_price": 217.5,
+    "current_price": 226.0,
     "cost_per_sheet": 245500,
-    "profit_loss": -28000,
-    "return_pct": -11.41
+    "profit_loss": -19500,
+    "return_pct": -7.94
   },
   "3264": {
     "name": "欣銓",
     "entry_date": "2026-10-08",
     "entry_price": 256.0,
-    "current_price": 177.0,
+    "current_price": 183.0,
     "cost_per_sheet": 256000,
-    "profit_loss": -79000,
-    "return_pct": -30.86
+    "profit_loss": -73000,
+    "return_pct": -28.52
   },
   "4174": {
     "name": "浩鼎",
     "entry_date": "2026-10-08",
     "entry_price": 53.7,
-    "current_price": 64.8,
+    "current_price": 71.2,
     "cost_per_sheet": 53700,
-    "profit_loss": 11100,
-    "return_pct": 20.67
+    "profit_loss": 17500,
+    "return_pct": 32.59
   },
   "5464": {
     "name": "霖宏",
@@ -1695,82 +1695,82 @@
     "name": "統一",
     "entry_date": "2026-10-13",
     "entry_price": 77.1,
-    "current_price": 76.1,
+    "current_price": 76.7,
     "cost_per_sheet": 77100,
-    "profit_loss": -1000,
-    "return_pct": -1.3
+    "profit_loss": -400,
+    "return_pct": -0.52
   },
   "1310": {
     "name": "台苯",
     "entry_date": "2026-10-13",
     "entry_price": 10.2,
-    "current_price": 7.06,
+    "current_price": 7.34,
     "cost_per_sheet": 10200,
-    "profit_loss": -3140,
-    "return_pct": -30.78
+    "profit_loss": -2860,
+    "return_pct": -28.04
   },
   "2340": {
     "name": "台亞",
     "entry_date": "2026-10-13",
     "entry_price": 53.7,
-    "current_price": 33.5,
+    "current_price": 33.8,
     "cost_per_sheet": 53700,
-    "profit_loss": -20200,
-    "return_pct": -37.62
+    "profit_loss": -19900,
+    "return_pct": -37.06
   },
   "2347": {
     "name": "聯強",
     "entry_date": "2026-10-13",
     "entry_price": 100.5,
-    "current_price": 71.4,
+    "current_price": 73.7,
     "cost_per_sheet": 100500,
-    "profit_loss": -29100,
-    "return_pct": -28.96
+    "profit_loss": -26800,
+    "return_pct": -26.67
   },
   "4961": {
     "name": "天鈺",
     "entry_date": "2026-10-13",
     "entry_price": 183.0,
-    "current_price": 175.5,
+    "current_price": 177.0,
     "cost_per_sheet": 183000,
-    "profit_loss": -7500,
-    "return_pct": -4.1
+    "profit_loss": -6000,
+    "return_pct": -3.28
   },
   "6715": {
     "name": "嘉基",
     "entry_date": "2026-10-13",
     "entry_price": 507.0,
-    "current_price": 317.5,
+    "current_price": 323.0,
     "cost_per_sheet": 507000,
-    "profit_loss": -189500,
-    "return_pct": -37.38
+    "profit_loss": -184000,
+    "return_pct": -36.29
   },
   "1569": {
     "name": "濱川",
     "entry_date": "2026-10-13",
     "entry_price": 81.0,
-    "current_price": 83.0,
+    "current_price": 89.9,
     "cost_per_sheet": 81000,
-    "profit_loss": 2000,
-    "return_pct": 2.47
+    "profit_loss": 8900,
+    "return_pct": 10.99
   },
   "3455": {
     "name": "由田",
     "entry_date": "2026-10-13",
     "entry_price": 291.0,
-    "current_price": 146.5,
+    "current_price": 160.5,
     "cost_per_sheet": 291000,
-    "profit_loss": -144500,
-    "return_pct": -49.66
+    "profit_loss": -130500,
+    "return_pct": -44.85
   },
   "5340": {
     "name": "建榮",
     "entry_date": "2026-10-13",
     "entry_price": 92.6,
-    "current_price": 77.4,
+    "current_price": 80.9,
     "cost_per_sheet": 92600,
-    "profit_loss": -15200,
-    "return_pct": -16.41
+    "profit_loss": -11700,
+    "return_pct": -12.63
   },
   "5465": {
     "name": "富驊",
@@ -1785,19 +1785,19 @@
     "name": "恩德",
     "entry_date": "2026-10-14",
     "entry_price": 24.9,
-    "current_price": 22.9,
+    "current_price": 22.35,
     "cost_per_sheet": 24900,
-    "profit_loss": -2000,
-    "return_pct": -8.03
+    "profit_loss": -2550,
+    "return_pct": -10.24
   },
   "1718": {
     "name": "中纖",
     "entry_date": "2026-10-14",
     "entry_price": 12.9,
-    "current_price": 8.05,
+    "current_price": 8.22,
     "cost_per_sheet": 12900,
-    "profit_loss": -4850,
-    "return_pct": -37.6
+    "profit_loss": -4680,
+    "return_pct": -36.28
   },
   "2025": {
     "name": "千興",
@@ -1821,28 +1821,28 @@
     "name": "遠東銀",
     "entry_date": "2026-10-14",
     "entry_price": 13.2,
-    "current_price": 12.05,
+    "current_price": 12.1,
     "cost_per_sheet": 13200,
-    "profit_loss": -1150,
-    "return_pct": -8.71
+    "profit_loss": -1100,
+    "return_pct": -8.33
   },
   "2881": {
     "name": "富邦金",
     "entry_date": "2026-10-14",
     "entry_price": 160.5,
-    "current_price": 138.5,
+    "current_price": 136.0,
     "cost_per_sheet": 160500,
-    "profit_loss": -22000,
-    "return_pct": -13.71
+    "profit_loss": -24500,
+    "return_pct": -15.26
   },
   "2913": {
     "name": "農林",
     "entry_date": "2026-10-14",
     "entry_price": 11.3,
-    "current_price": 8.92,
+    "current_price": 9.16,
     "cost_per_sheet": 11300,
-    "profit_loss": -2380,
-    "return_pct": -21.06
+    "profit_loss": -2140,
+    "return_pct": -18.94
   },
   "4934": {
     "name": "太極",
@@ -1857,10 +1857,10 @@
     "name": "富喬",
     "entry_date": "2026-10-14",
     "entry_price": 134.0,
-    "current_price": 120.5,
+    "current_price": 132.5,
     "cost_per_sheet": 134000,
-    "profit_loss": -13500,
-    "return_pct": -10.07
+    "profit_loss": -1500,
+    "return_pct": -1.12
   },
   "3114": {
     "name": "好德",
@@ -1875,10 +1875,10 @@
     "name": "台星科",
     "entry_date": "2026-10-14",
     "entry_price": 292.5,
-    "current_price": 132.5,
+    "current_price": 143.0,
     "cost_per_sheet": 292500,
-    "profit_loss": -160000,
-    "return_pct": -54.7
+    "profit_loss": -149500,
+    "return_pct": -51.11
   },
   "6122": {
     "name": "擎邦",
@@ -1902,55 +1902,55 @@
     "name": "倉和",
     "entry_date": "2026-10-14",
     "entry_price": 325.0,
-    "current_price": 232.5,
+    "current_price": 250.0,
     "cost_per_sheet": 325000,
-    "profit_loss": -92500,
-    "return_pct": -28.46
+    "profit_loss": -75000,
+    "return_pct": -23.08
   },
   "2834": {
     "name": "臺企銀",
     "entry_date": "2026-10-15",
     "entry_price": 17.65,
-    "current_price": 16.45,
+    "current_price": 16.55,
     "cost_per_sheet": 17650,
-    "profit_loss": -1200,
-    "return_pct": -6.8
+    "profit_loss": -1100,
+    "return_pct": -6.23
   },
   "2897": {
     "name": "王道銀行",
     "entry_date": "2026-10-15",
     "entry_price": 10.85,
-    "current_price": 10.05,
+    "current_price": 10.15,
     "cost_per_sheet": 10850,
-    "profit_loss": -800,
-    "return_pct": -7.37
+    "profit_loss": -700,
+    "return_pct": -6.45
   },
   "2023": {
     "name": "燁輝",
     "entry_date": "2026-10-16",
     "entry_price": 15.05,
-    "current_price": 13.6,
+    "current_price": 13.65,
     "cost_per_sheet": 15050,
-    "profit_loss": -1450,
-    "return_pct": -9.63
+    "profit_loss": -1400,
+    "return_pct": -9.3
   },
   "2489": {
     "name": "瑞軒",
     "entry_date": "2026-10-16",
     "entry_price": 40.85,
-    "current_price": 30.65,
+    "current_price": 31.7,
     "cost_per_sheet": 40850,
-    "profit_loss": -10200,
-    "return_pct": -24.97
+    "profit_loss": -9150,
+    "return_pct": -22.4
   },
   "4960": {
     "name": "誠美材",
     "entry_date": "2026-10-16",
     "entry_price": 25.3,
-    "current_price": 25.15,
+    "current_price": 26.2,
     "cost_per_sheet": 25300,
-    "profit_loss": -150,
-    "return_pct": -0.59
+    "profit_loss": 900,
+    "return_pct": 3.56
   },
   "1595": {
     "name": "川寶",
@@ -1965,19 +1965,19 @@
     "name": "晉泰",
     "entry_date": "2026-10-16",
     "entry_price": 36.05,
-    "current_price": 36.8,
+    "current_price": 39.55,
     "cost_per_sheet": 36050,
-    "profit_loss": 750,
-    "return_pct": 2.08
+    "profit_loss": 3500,
+    "return_pct": 9.71
   },
   "6234": {
     "name": "高僑",
     "entry_date": "2026-10-16",
     "entry_price": 48.1,
-    "current_price": 47.9,
+    "current_price": 49.45,
     "cost_per_sheet": 48100,
-    "profit_loss": -200,
-    "return_pct": -0.42
+    "profit_loss": 1350,
+    "return_pct": 2.81
   },
   "6485": {
     "name": "點序",
@@ -2001,181 +2001,181 @@
     "name": "瑞昱",
     "entry_date": "2026-10-21",
     "entry_price": 792.0,
-    "current_price": 722.0,
+    "current_price": 709.0,
     "cost_per_sheet": 792000,
-    "profit_loss": -70000,
-    "return_pct": -8.84
+    "profit_loss": -83000,
+    "return_pct": -10.48
   },
   "3016": {
     "name": "嘉晶",
     "entry_date": "2026-10-21",
     "entry_price": 154.5,
-    "current_price": 97.0,
+    "current_price": 100.5,
     "cost_per_sheet": 154500,
-    "profit_loss": -57500,
-    "return_pct": -37.22
+    "profit_loss": -54000,
+    "return_pct": -34.95
   },
   "8996": {
     "name": "高力",
     "entry_date": "2026-10-21",
     "entry_price": 1660.0,
-    "current_price": 1220.0,
+    "current_price": 1340.0,
     "cost_per_sheet": 1660000,
-    "profit_loss": -440000,
-    "return_pct": -26.51
+    "profit_loss": -320000,
+    "return_pct": -19.28
   },
   "3147": {
     "name": "大綜",
     "entry_date": "2026-10-21",
     "entry_price": 308.5,
-    "current_price": 290.5,
+    "current_price": 299.0,
     "cost_per_sheet": 308500,
-    "profit_loss": -18000,
-    "return_pct": -5.83
+    "profit_loss": -9500,
+    "return_pct": -3.08
   },
   "3236": {
     "name": "千如",
     "entry_date": "2026-10-21",
     "entry_price": 56.3,
-    "current_price": 37.35,
+    "current_price": 38.5,
     "cost_per_sheet": 56300,
-    "profit_loss": -18950,
-    "return_pct": -33.66
+    "profit_loss": -17800,
+    "return_pct": -31.62
   },
   "8111": {
     "name": "立碁",
     "entry_date": "2026-10-21",
     "entry_price": 82.6,
-    "current_price": 60.6,
+    "current_price": 61.5,
     "cost_per_sheet": 82600,
-    "profit_loss": -22000,
-    "return_pct": -26.63
+    "profit_loss": -21100,
+    "return_pct": -25.54
   },
   "2254": {
     "name": "巨鎧精密-創",
     "entry_date": "2026-10-22",
     "entry_price": 97.9,
-    "current_price": 113.5,
+    "current_price": 113.0,
     "cost_per_sheet": 97900,
-    "profit_loss": 15600,
-    "return_pct": 15.93
+    "profit_loss": 15100,
+    "return_pct": 15.42
   },
   "2468": {
     "name": "華經",
     "entry_date": "2026-10-27",
     "entry_price": 55.0,
-    "current_price": 68.0,
+    "current_price": 75.7,
     "cost_per_sheet": 55000,
-    "profit_loss": 13000,
-    "return_pct": 23.64
+    "profit_loss": 20700,
+    "return_pct": 37.64
   },
   "3035": {
     "name": "智原",
     "entry_date": "2026-10-27",
     "entry_price": 191.5,
-    "current_price": 177.5,
+    "current_price": 183.0,
     "cost_per_sheet": 191500,
-    "profit_loss": -14000,
-    "return_pct": -7.31
+    "profit_loss": -8500,
+    "return_pct": -4.44
   },
   "3406": {
     "name": "玉晶光",
     "entry_date": "2026-10-27",
     "entry_price": 1210.0,
-    "current_price": 803.0,
+    "current_price": 822.0,
     "cost_per_sheet": 1210000,
-    "profit_loss": -407000,
-    "return_pct": -33.64
+    "profit_loss": -388000,
+    "return_pct": -32.07
   },
   "3703": {
     "name": "欣陸",
     "entry_date": "2026-10-27",
     "entry_price": 21.75,
-    "current_price": 21.0,
+    "current_price": 20.95,
     "cost_per_sheet": 21750,
-    "profit_loss": -750,
-    "return_pct": -3.45
+    "profit_loss": -800,
+    "return_pct": -3.68
   },
   "1809": {
     "name": "中釉",
     "entry_date": "2026-10-28",
     "entry_price": 48.0,
-    "current_price": 34.1,
+    "current_price": 35.3,
     "cost_per_sheet": 48000,
-    "profit_loss": -13900,
-    "return_pct": -28.96
+    "profit_loss": -12700,
+    "return_pct": -26.46
   },
   "2323": {
     "name": "中環",
     "entry_date": "2026-10-28",
     "entry_price": 11.8,
-    "current_price": 11.5,
+    "current_price": 11.25,
     "cost_per_sheet": 11800,
-    "profit_loss": -300,
-    "return_pct": -2.54
+    "profit_loss": -550,
+    "return_pct": -4.66
   },
   "6152": {
     "name": "百一",
     "entry_date": "2026-10-28",
     "entry_price": 18.5,
-    "current_price": 18.35,
+    "current_price": 18.95,
     "cost_per_sheet": 18500,
-    "profit_loss": -150,
-    "return_pct": -0.81
+    "profit_loss": 450,
+    "return_pct": 2.43
   },
   "6196": {
     "name": "帆宣",
     "entry_date": "2026-10-28",
     "entry_price": 592.0,
-    "current_price": 368.0,
+    "current_price": 382.5,
     "cost_per_sheet": 592000,
-    "profit_loss": -224000,
-    "return_pct": -37.84
+    "profit_loss": -209500,
+    "return_pct": -35.39
   },
   "6706": {
     "name": "惠特",
     "entry_date": "2026-10-28",
     "entry_price": 140.0,
-    "current_price": 102.0,
+    "current_price": 107.0,
     "cost_per_sheet": 140000,
-    "profit_loss": -38000,
-    "return_pct": -27.14
+    "profit_loss": -33000,
+    "return_pct": -23.57
   },
   "3219": {
     "name": "倚強科",
     "entry_date": "2026-10-28",
     "entry_price": 107.5,
-    "current_price": 84.5,
+    "current_price": 87.6,
     "cost_per_sheet": 107500,
-    "profit_loss": -23000,
-    "return_pct": -21.4
+    "profit_loss": -19900,
+    "return_pct": -18.51
   },
   "3707": {
     "name": "漢磊",
     "entry_date": "2026-10-28",
     "entry_price": 72.0,
-    "current_price": 51.8,
+    "current_price": 53.0,
     "cost_per_sheet": 72000,
-    "profit_loss": -20200,
-    "return_pct": -28.06
+    "profit_loss": -19000,
+    "return_pct": -26.39
   },
   "5230": {
     "name": "雷笛克光學",
     "entry_date": "2026-10-28",
     "entry_price": 27.6,
-    "current_price": 32.6,
+    "current_price": 33.1,
     "cost_per_sheet": 27600,
-    "profit_loss": 5000,
-    "return_pct": 18.12
+    "profit_loss": 5500,
+    "return_pct": 19.93
   },
   "8050": {
     "name": "廣積",
     "entry_date": "2026-10-28",
     "entry_price": 64.3,
-    "current_price": 50.4,
+    "current_price": 52.4,
     "cost_per_sheet": 64300,
-    "profit_loss": -13900,
-    "return_pct": -21.62
+    "profit_loss": -11900,
+    "return_pct": -18.51
   },
   "2020": {
     "name": "美亞",
@@ -2190,46 +2190,46 @@
     "name": "華新科",
     "entry_date": "2026-10-29",
     "entry_price": 423.0,
-    "current_price": 252.0,
+    "current_price": 270.5,
     "cost_per_sheet": 423000,
-    "profit_loss": -171000,
-    "return_pct": -40.43
+    "profit_loss": -152500,
+    "return_pct": -36.05
   },
   "5309": {
     "name": "系統電",
     "entry_date": "2026-10-29",
     "entry_price": 69.5,
-    "current_price": 46.05,
+    "current_price": 47.5,
     "cost_per_sheet": 69500,
-    "profit_loss": -23450,
-    "return_pct": -33.74
+    "profit_loss": -22000,
+    "return_pct": -31.65
   },
   "2352": {
     "name": "佳世達",
     "entry_date": "2026-10-30",
     "entry_price": 33.8,
-    "current_price": 25.4,
+    "current_price": 25.85,
     "cost_per_sheet": 33800,
-    "profit_loss": -8400,
-    "return_pct": -24.85
+    "profit_loss": -7950,
+    "return_pct": -23.52
   },
   "4526": {
     "name": "東台",
     "entry_date": "2026-10-30",
     "entry_price": 56.0,
-    "current_price": 41.8,
+    "current_price": 43.8,
     "cost_per_sheet": 56000,
-    "profit_loss": -14200,
-    "return_pct": -25.36
+    "profit_loss": -12200,
+    "return_pct": -21.79
   },
   "5013": {
     "name": "強新",
     "entry_date": "2026-10-30",
     "entry_price": 55.1,
-    "current_price": 49.5,
+    "current_price": 50.6,
     "cost_per_sheet": 55100,
-    "profit_loss": -5600,
-    "return_pct": -10.16
+    "profit_loss": -4500,
+    "return_pct": -8.17
   },
   "9103": {
     "name": "美德醫療-DR",
@@ -2244,37 +2244,37 @@
     "name": "廣豐",
     "entry_date": "2026-11-04",
     "entry_price": 14.15,
-    "current_price": 14.9,
+    "current_price": 16.15,
     "cost_per_sheet": 14150,
-    "profit_loss": 750,
-    "return_pct": 5.3
+    "profit_loss": 2000,
+    "return_pct": 14.13
   },
   "1802": {
     "name": "台玻",
     "entry_date": "2026-11-04",
     "entry_price": 66.7,
-    "current_price": 66.6,
+    "current_price": 68.7,
     "cost_per_sheet": 66700,
-    "profit_loss": -100,
-    "return_pct": -0.15
+    "profit_loss": 2000,
+    "return_pct": 3.0
   },
   "2030": {
     "name": "彰源",
     "entry_date": "2026-11-04",
     "entry_price": 26.8,
-    "current_price": 22.7,
+    "current_price": 23.4,
     "cost_per_sheet": 26800,
-    "profit_loss": -4100,
-    "return_pct": -15.3
+    "profit_loss": -3400,
+    "return_pct": -12.69
   },
   "4720": {
     "name": "德淵",
     "entry_date": "2026-11-04",
     "entry_price": 33.3,
-    "current_price": 23.65,
+    "current_price": 24.1,
     "cost_per_sheet": 33300,
-    "profit_loss": -9650,
-    "return_pct": -28.98
+    "profit_loss": -9200,
+    "return_pct": -27.63
   },
   "4770": {
     "name": "上品",
@@ -2289,64 +2289,64 @@
     "name": "碩禾",
     "entry_date": "2026-11-04",
     "entry_price": 147.0,
-    "current_price": 128.5,
+    "current_price": 135.5,
     "cost_per_sheet": 147000,
-    "profit_loss": -18500,
-    "return_pct": -12.59
+    "profit_loss": -11500,
+    "return_pct": -7.82
   },
   "4903": {
     "name": "聯光通",
     "entry_date": "2026-11-04",
     "entry_price": 53.1,
-    "current_price": 40.75,
+    "current_price": 44.3,
     "cost_per_sheet": 53100,
-    "profit_loss": -12350,
-    "return_pct": -23.26
+    "profit_loss": -8800,
+    "return_pct": -16.57
   },
   "2010": {
     "name": "春源",
     "entry_date": "2026-11-10",
     "entry_price": 23.1,
-    "current_price": 21.25,
+    "current_price": 21.6,
     "cost_per_sheet": 23100,
-    "profit_loss": -1850,
-    "return_pct": -8.01
+    "profit_loss": -1500,
+    "return_pct": -6.49
   },
   "2355": {
     "name": "敬鵬",
     "entry_date": "2026-11-11",
     "entry_price": 55.2,
-    "current_price": 70.5,
+    "current_price": 76.7,
     "cost_per_sheet": 55200,
-    "profit_loss": 15300,
-    "return_pct": 27.72
+    "profit_loss": 21500,
+    "return_pct": 38.95
   },
   "2891": {
     "name": "中信金",
     "entry_date": "2026-11-11",
     "entry_price": 74.7,
-    "current_price": 67.4,
+    "current_price": 65.2,
     "cost_per_sheet": 74700,
-    "profit_loss": -7300,
-    "return_pct": -9.77
+    "profit_loss": -9500,
+    "return_pct": -12.72
   },
   "4904": {
     "name": "遠傳",
     "entry_date": "2026-11-11",
     "entry_price": 108.0,
-    "current_price": 103.0,
+    "current_price": 102.5,
     "cost_per_sheet": 108000,
-    "profit_loss": -5000,
-    "return_pct": -4.63
+    "profit_loss": -5500,
+    "return_pct": -5.09
   },
   "5876": {
     "name": "上海商銀",
     "entry_date": "2026-11-11",
     "entry_price": 51.8,
-    "current_price": 51.1,
+    "current_price": 51.4,
     "cost_per_sheet": 51800,
-    "profit_loss": -700,
-    "return_pct": -1.35
+    "profit_loss": -400,
+    "return_pct": -0.77
   },
   "3564": {
     "name": "其陽",
@@ -2361,44 +2361,71 @@
     "name": "華航",
     "entry_date": "2026-11-13",
     "entry_price": 23.2,
-    "current_price": 21.8,
+    "current_price": 21.65,
     "cost_per_sheet": 23200,
-    "profit_loss": -1400,
-    "return_pct": -6.03
+    "profit_loss": -1550,
+    "return_pct": -6.68
   },
   "4128": {
     "name": "中天",
     "entry_date": "2026-11-13",
     "entry_price": 14.5,
-    "current_price": 11.55,
+    "current_price": 11.9,
     "cost_per_sheet": 14500,
-    "profit_loss": -2950,
-    "return_pct": -20.34
+    "profit_loss": -2600,
+    "return_pct": -17.93
   },
   "6150": {
     "name": "撼訊",
     "entry_date": "2026-11-13",
     "entry_price": 81.6,
-    "current_price": 80.0,
+    "current_price": 82.9,
     "cost_per_sheet": 81600,
-    "profit_loss": -1600,
-    "return_pct": -1.96
+    "profit_loss": 1300,
+    "return_pct": 1.59
   },
   "6233": {
     "name": "旺玖",
     "entry_date": "2026-11-13",
     "entry_price": 35.0,
-    "current_price": 25.75,
+    "current_price": 25.7,
     "cost_per_sheet": 35000,
-    "profit_loss": -9250,
-    "return_pct": -26.43
+    "profit_loss": -9300,
+    "return_pct": -26.57
   },
   "1476": {
     "name": "儒鴻",
     "entry_date": "2026-12-02",
     "entry_price": 388.0,
-    "current_price": 388.0,
+    "current_price": 380.5,
     "cost_per_sheet": 388000,
+    "profit_loss": -7500,
+    "return_pct": -1.93
+  },
+  "3661": {
+    "name": "世芯-KY",
+    "entry_date": "2026-12-03",
+    "entry_price": 4200.0,
+    "current_price": 4200.0,
+    "cost_per_sheet": 4200000,
+    "profit_loss": 0,
+    "return_pct": 0.0
+  },
+  "8213": {
+    "name": "志超",
+    "entry_date": "2026-12-03",
+    "entry_price": 41.0,
+    "current_price": 41.0,
+    "cost_per_sheet": 41000,
+    "profit_loss": 0,
+    "return_pct": 0.0
+  },
+  "6609": {
+    "name": "瀧澤科",
+    "entry_date": "2026-12-03",
+    "entry_price": 48.7,
+    "current_price": 48.7,
+    "cost_per_sheet": 48700,
     "profit_loss": 0,
     "return_pct": 0.0
   }
