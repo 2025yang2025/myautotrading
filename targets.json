@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-16 02:44:39",
+  "updated_at": "2026-12-17 13:45:55",
   "targets": [
+    {
+      "symbol": "2033",
+      "name": "佳大"
+    },
     {
       "symbol": "2468",
       "name": "華經"
     },
     {
-      "symbol": "2471",
-      "name": "資通"
-    },
-    {
-      "symbol": "3704",
-      "name": "合勤控"
+      "symbol": "3051",
+      "name": "力特"
     },
     {
       "symbol": "6108",
       "name": "競國"
     },
     {
-      "symbol": "6416",
-      "name": "瑞祺電通"
+      "symbol": "6221",
+      "name": "晉泰"
     },
     {
-      "symbol": "6697",
-      "name": "東捷資訊"
+      "symbol": "6751",
+      "name": "智聯服務"
     },
     {
-      "symbol": "7714",
-      "name": "創泓科技"
+      "symbol": "8415",
+      "name": "大國鋼"
     }
   ]
 }
