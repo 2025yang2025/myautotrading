@@ -1,29 +1,33 @@
 {
-  "updated_at": "2026-12-29 15:31:57",
+  "updated_at": "2026-12-30 14:47:52",
   "targets": [
+    {
+      "symbol": "1229",
+      "name": "聯華"
+    },
     {
       "symbol": "2355",
       "name": "敬鵬"
     },
     {
-      "symbol": "6416",
-      "name": "瑞祺電通"
+      "symbol": "2466",
+      "name": "冠西電"
     },
     {
-      "symbol": "6446",
-      "name": "藥華藥"
+      "symbol": "2474",
+      "name": "可成"
     },
     {
-      "symbol": "9933",
-      "name": "中鼎"
+      "symbol": "6108",
+      "name": "競國"
     },
     {
-      "symbol": "6150",
-      "name": "撼訊"
+      "symbol": "5353",
+      "name": "台林"
     },
     {
-      "symbol": "6811",
-      "name": "宏碁資訊"
+      "symbol": "5490",
+      "name": "同亨"
     },
     {
       "symbol": "6870",
