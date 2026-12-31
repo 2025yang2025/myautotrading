@@ -1,37 +1,33 @@
 {
-  "updated_at": "2026-12-30 14:47:52",
+  "updated_at": "2026-12-31 14:55:28",
   "targets": [
     {
-      "symbol": "1229",
-      "name": "聯華"
+      "symbol": "1476",
+      "name": "儒鴻"
     },
     {
-      "symbol": "2355",
-      "name": "敬鵬"
+      "symbol": "2379",
+      "name": "瑞昱"
     },
     {
-      "symbol": "2466",
-      "name": "冠西電"
+      "symbol": "2412",
+      "name": "中華電"
     },
     {
       "symbol": "2474",
       "name": "可成"
     },
     {
-      "symbol": "6108",
-      "name": "競國"
+      "symbol": "9933",
+      "name": "中鼎"
     },
     {
-      "symbol": "5353",
-      "name": "台林"
+      "symbol": "7714",
+      "name": "創泓科技"
     },
     {
-      "symbol": "5490",
-      "name": "同亨"
-    },
-    {
-      "symbol": "6870",
-      "name": "騰雲*"
+      "symbol": "8272",
+      "name": "全景軟體"
     }
   ]
 }
